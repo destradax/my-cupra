@@ -8,6 +8,7 @@ Read versioned docs before writing code: https://docs.expo.dev/versions/v57.0.0/
 - expo-router (file-based routing), entry point: `expo-router/entry`
 - React compiler and typed routes are **enabled** in `app.json` experiments
 - No test runner configured; no CI pipeline
+- [Open Knowledge Format](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md) documents used for app description
 
 ## Source layout
 
@@ -17,6 +18,7 @@ Read versioned docs before writing code: https://docs.expo.dev/versions/v57.0.0/
 ## Path aliases
 
 Defined in `tsconfig.json`:
+
 - `@/*` → `./src/*`
 - `@/assets/*` → `./assets/*`
 

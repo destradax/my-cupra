@@ -4,16 +4,18 @@ Read versioned docs before writing code: https://docs.expo.dev/versions/v57.0.0/
 
 ## Project basics
 
+- Offline-only car document holder for Cupra owners (PDFs, profile picture, banner)
 - React 19.2, React Native 0.86, TypeScript 6
 - expo-router (file-based routing), entry point: `expo-router/entry`
 - React compiler and typed routes are **enabled** in `app.json` experiments
 - No test runner configured; no CI pipeline
-- [Open Knowledge Format](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md) documents used for app description
+- App is in early scaffold state — most screens are template code
 
 ## Source layout
 
 - App screens live in `src/app/` (not the root `app/` folder)
 - `example/` is the original template starter code, not active source
+- `src/app/*.md` files are [OKF](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md) design specs — read these to understand intended app behavior before implementing features
 
 ## Path aliases
 
@@ -25,7 +27,7 @@ Defined in `tsconfig.json`:
 ## Commands
 
 - `npm run start` — dev server
-- `npx expo lint` — lint (do not run eslint directly)
+- `npm run lint` — lint (do not run eslint directly)
 - No typecheck or test scripts exist yet
 
 ## Gotchas

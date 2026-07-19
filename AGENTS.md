@@ -1,3 +1,34 @@
-# Expo HAS CHANGED
+# Expo SDK 57 + React 19
 
-Read the exact versioned docs at https://docs.expo.dev/versions/v57.0.0/ before writing any code.
+Read versioned docs before writing code: https://docs.expo.dev/versions/v57.0.0/
+
+## Project basics
+
+- React 19.2, React Native 0.86, TypeScript 6
+- expo-router (file-based routing), entry point: `expo-router/entry`
+- React compiler and typed routes are **enabled** in `app.json` experiments
+- No test runner configured; no CI pipeline
+
+## Source layout
+
+- App screens live in `src/app/` (not the root `app/` folder)
+- `example/` is the original template starter code, not active source
+
+## Path aliases
+
+Defined in `tsconfig.json`:
+- `@/*` → `./src/*`
+- `@/assets/*` → `./assets/*`
+
+## Commands
+
+- `npm run start` — dev server
+- `npx expo lint` — lint (do not run eslint directly)
+- No typecheck or test scripts exist yet
+
+## Gotchas
+
+- Expo SDK 57 has breaking changes from 52–56. Always verify API usage against the v57 docs, not examples from older versions online.
+- `react-native-reanimated` 4.x and `react-native-gesture-handler` 2.x APIs differ from v3/v1 — check docs before using animations or gestures.
+- Web output is `"static"` mode in app.json.
+- The `CLAUDE.md` file just references this file.
